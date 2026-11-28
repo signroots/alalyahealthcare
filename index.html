@@ -39,7 +39,7 @@ footer a:hover{text-decoration:underline}
   .b1{width:220px;height:220px;top:-130px;right:-90px}
   .b2,.b3{width:200px;height:200px;bottom:-120px;left:-90px}
   .logo{height:min(20vh,42vw)}
-h1{margin-top:12px;font-size:clamp(1.5rem,7.5vw,2.2rem)}
+  h1{margin-top:12px;font-size:clamp(1.2rem,7.4vw,2.2rem);white-space:nowrap}
   .lead{margin-top:10px;font-size:.95rem}
   .contact{grid-template-columns:1fr;gap:8px;margin-top:18px}
   .contact div{padding:9px 14px}
@@ -53,7 +53,7 @@ h1{margin-top:12px;font-size:clamp(1.5rem,7.5vw,2.2rem)}
   .contact div{font-size:.8rem}
 }
 /* Short screens (laptops, landscape phones): shrink, and scroll if still needed */
-@media (max-height:720px){
+@media (max-height:720px) and (min-width:701px){
   .logo{height:max(34vh,110px)}
   h1{font-size:clamp(2rem,6vw,3.2rem);margin-top:12px}
   .contact,.social{margin-top:12px}
