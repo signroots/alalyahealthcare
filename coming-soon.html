@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Al Alya Healthcare &amp; Nursing Services — Coming Soon</title>
+<style>
+:root{--bg:#f5fbfa;--card:#ffffff;--ink:#17332f;--muted:#55706b;--teal:#1f8a7b;--teal2:#5cc5b5;--pink:#f7b4b4;--line:#d8ece8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1c1a;--card:#152826;--ink:#e8f5f2;--muted:#9bb8b2;--teal:#5cc5b5;--teal2:#2a9d8f;--pink:#e79a9a;--line:#244240}}
+:root[data-theme="dark"]{--bg:#0e1c1a;--card:#152826;--ink:#e8f5f2;--muted:#9bb8b2;--teal:#5cc5b5;--teal2:#2a9d8f;--pink:#e79a9a;--line:#244240}
+*{box-sizing:border-box;margin:0}
+html{min-height:100%;scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.6;min-height:100vh;overflow-x:hidden;position:relative}
+.blob{position:fixed;z-index:0;pointer-events:none;border-radius:40px;transform:rotate(45deg)}
+.b1{width:340px;height:340px;top:-190px;right:-120px;background:linear-gradient(135deg,var(--teal2),var(--teal));opacity:.85}
+.b2{width:300px;height:300px;bottom:-170px;left:-110px;background:linear-gradient(135deg,var(--teal2),var(--teal));opacity:.85}
+.b3{width:300px;height:300px;bottom:-150px;left:-140px;background:var(--pink);opacity:.6}
+main{position:relative;z-index:1;width:100%;max-width:880px;margin:0 auto;padding:20px 20px;text-align:center;
+min-height:100vh;min-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
+display:flex;flex-direction:column;justify-content:center;align-items:center}
+.logo{height:min(54vh,580px);max-width:88%;width:auto;object-fit:contain;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.logo{animation:none}}
+h1{margin-top:26px;font-size:clamp(2.2rem,9vw,6rem);line-height:1.1;color:var(--teal);font-weight:800;text-wrap:balance}
+.lead{max-width:600px;margin:16px auto 0;color:var(--muted);font-size:1.05rem}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:26px 0 0;width:100%;text-align:left}
+.contact div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-size:.85rem}
+.contact h3{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+.contact a{color:var(--ink);text-decoration:none;word-break:break-word}
+.social{display:flex;gap:14px;justify-content:center;margin-top:24px}
+.social a{display:inline-flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;background:var(--card);border:1.5px solid var(--line);transition:transform .15s,border-color .15s}
+.social a:hover{transform:translateY(-2px);border-color:var(--teal)}
+.social svg{width:23px;height:23px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+footer{margin-top:18px;font-size:.78rem;color:var(--muted)}
+footer a{color:var(--teal);font-weight:600;text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* Tablets and phones */
+@media (max-width:700px){
+  .b1{width:220px;height:220px;top:-130px;right:-90px}
+  .b2,.b3{width:200px;height:200px;bottom:-120px;left:-90px}
+  .logo{height:min(30vh,62vw)}
+  h1{margin-top:16px;font-size:clamp(2rem,10.5vw,3rem)}
+  .lead{margin-top:10px;font-size:.95rem}
+  .contact{grid-template-columns:1fr;gap:8px;margin-top:18px}
+  .contact div{padding:9px 14px}
+  .social{margin-top:18px}
+  footer{margin-top:14px}
+}
+/* Small phones */
+@media (max-width:380px){
+  main{padding:16px 14px}
+  .lead{font-size:.88rem}
+  .contact div{font-size:.8rem}
+}
+/* Short screens (laptops, landscape phones): shrink, and scroll if still needed */
+@media (max-height:720px){
+  .logo{height:max(34vh,110px)}
+  h1{font-size:clamp(2rem,6vw,3.2rem);margin-top:12px}
+  .contact,.social{margin-top:12px}
+  footer{margin-top:10px}
+}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b3"></div><div class="blob b2"></div>
+<main>
+  <img class="logo" src="images/logo.png" alt="Al Alya Healthcare &amp; Nursing Services">
+  <h1>Under Maintenance</h1>
+  <p class="lead">Quality healthcare and nursing services in Qatar.</p>
+
+  <div class="contact">
+    <div><h3>Call</h3><a href="tel:+97444644650">446 446 50</a> · <a href="tel:+97466644650">666 446 50</a></div>
+    <div><h3>Email</h3><a href="mailto:info@alayahealthcare.com">info@alayahealthcare.com</a></div>
+    <div><h3>Visit</h3>Office 8, 2nd Floor, Building 317, Street 250, D Ring Road, Nuaija, Doha, Qatar</div>
+  </div>
+  <div class="social">
+    <a href="https://wa.me/97466644650" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-.9.8a4 4 0 0 1-2-2l.8-.9-1-2z"/></svg></a>
+    <a href="https://www.instagram.com/alalyahealthcare/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></a>
+  </div>
+  <footer><p>© 2026 All rights reserved. Powered by <a href="https://signroots.com/" target="_blank" rel="noopener noreferrer">signrOots</a></p></footer>
+</main>
+</body>
+</html>
